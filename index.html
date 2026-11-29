@@ -2,39 +2,210 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Astreas Studio</title>
-<meta name="description" content="Astreas Studio crée des applications, dont Ignite.">
-<link rel="icon" href="favicon.png">
-<link rel="stylesheet" href="style.css">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Astreas Studio — Petites apps, vrais changements</title>
+<meta name="description" content="Astreas Studio est un studio indépendant qui crée des applications pensées pour améliorer le quotidien, dont Ignite.">
+<link rel="canonical" href="https://astreas-studio.com/">
+<meta name="theme-color" content="#FAFAFC">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Astreas Studio — Petites apps, vrais changements">
+<meta property="og:description" content="Un studio indépendant qui crée des applications pensées pour améliorer le quotidien.">
+<meta property="og:url" content="https://astreas-studio.com/">
+<link rel="icon" href="images/studio/favicon-studio.svg" type="image/svg+xml">
+<link rel="icon" href="images/studio/favicon-studio-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="images/studio/apple-touch-icon-studio.png">
+<link rel="stylesheet" href="studio.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="studio.js" defer></script>
 </head>
-<body>
-<header class="haut">
-  <a class="marque" href="./">Astreas Studio</a>
-  <nav><a href="ignite/">Ignite</a> <a href="ignite/aide/">Aide et contact</a> <a href="ignite/confidentialite/">Confidentialité</a> <a href="ignite/conditions/">Conditions</a></nav>
+<body class="studio-home">
+<a class="s-skip" href="#contenu">Aller au contenu</a>
+
+<!-- Symboles réutilisés : monogramme Astreas (A + orbite fine + étoile) et étoile -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="s-a-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7A69E0"/>
+      <stop offset="1" stop-color="#5443BE"/>
+    </linearGradient>
+  </defs>
+  <symbol id="s-mono" viewBox="0 0 64 64">
+    <!-- l'orbite passe derrière le A en haut, devant en bas -->
+    <g class="s-mono__orbit" transform="rotate(-20 32 38)" fill="none" stroke="#9C84E4" stroke-width="2.6" stroke-linecap="round"><path d="M5 38A27 8 0 0 1 59 38"/></g>
+    <path d="M32 6.5 51.8 56H41.4L32 31.2 22.6 56H12.2Z" fill="url(#s-a-grad)"/>
+    <g class="s-mono__orbit" transform="rotate(-20 32 38)" fill="none" stroke="#9C84E4" stroke-width="2.6" stroke-linecap="round"><path d="M59 38A27 8 0 0 1 5 38"/></g>
+    <path transform="translate(56.5 28.5) scale(.72)" d="M0-10C1.4-2.2 2.2-1.4 10 0 2.2 1.4 1.4 2.2 0 10-1.4 2.2-2.2 1.4-10 0-2.2-1.4-1.4-2.2 0-10Z" fill="#C98BD6"/>
+  </symbol>
+  <symbol id="s-star" viewBox="-10 -10 20 20">
+    <path d="M0-10C1.4-2.2 2.2-1.4 10 0 2.2 1.4 1.4 2.2 0 10-1.4 2.2-2.2 1.4-10 0-2.2-1.4-1.4-2.2 0-10Z" fill="currentColor"/>
+  </symbol>
+</svg>
+
+<header class="s-header" id="haut">
+  <div class="s-header__inner">
+    <a class="s-logo" href="./" aria-label="Astreas Studio, accueil">
+      <svg class="s-logo__mark" aria-hidden="true"><use href="#s-mono"/></svg>
+      <span class="s-logo__word">astreas studio<span class="s-logo__dot">.</span></span>
+    </a>
+    <button class="s-menu-btn" type="button" aria-expanded="false" aria-controls="s-nav">
+      <span class="s-menu-btn__bars" aria-hidden="true"></span>
+      <span class="s-visually-hidden">Menu</span>
+    </button>
+    <nav class="s-nav" id="s-nav" aria-label="Navigation principale">
+      <a href="#apps">Applications</a>
+      <a href="#studio">À propos</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
 </header>
-<main>
-<section class="studio">
-  <h1>Astreas Studio</h1>
-  <p>Petites apps, vrais changements.</p>
-</section>
-<section class="apps">
-  <h2 class="titre">Nos applications</h2>
-  <a class="app" href="ignite/">
-    <img src="images/icon.png" alt="Icône d’Ignite">
-    <div>
-      <h3>Ignite</h3>
-      <p>Reprends la main sur ton temps d’écran, avec une petite flamme qui grandit à chaque moment rendu à ta vie.</p>
-      <span class="lien">Découvrir Ignite →</span>
+
+<main id="contenu">
+
+  <!-- A. Hero -->
+  <section class="s-hero" aria-labelledby="hero-titre">
+    <div class="s-hero__sky" aria-hidden="true">
+      <span class="s-halo s-halo--lavande"></span>
+      <span class="s-halo s-halo--peche"></span>
+      <svg class="s-orbits" viewBox="0 0 1200 640" preserveAspectRatio="xMidYMid meet" focusable="false">
+        <defs>
+          <radialGradient id="s-glow">
+            <stop offset="0" stop-color="#FFC69C" stop-opacity=".95"/>
+            <stop offset="1" stop-color="#FFC69C" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <g transform="rotate(-9 600 330)" fill="none">
+          <ellipse class="s-orbit s-orbit--1" cx="600" cy="330" rx="540" ry="168" pathLength="1"/>
+          <ellipse class="s-orbit s-orbit--2" cx="600" cy="330" rx="420" ry="128" pathLength="1"/>
+          <ellipse class="s-orbit s-orbit--3" cx="600" cy="330" rx="300" ry="90" pathLength="1"/>
+        </g>
+        <g class="s-orbit-star" transform="translate(992 159)">
+          <circle r="30" fill="url(#s-glow)"/>
+          <use href="#s-star" x="-9" y="-9" width="18" height="18"/>
+        </g>
+      </svg>
     </div>
-  </a>
-</section>
+
+    <div class="s-hero__content">
+      <div class="s-hero__mark s-rise" style="--d:0" aria-hidden="true">
+        <svg viewBox="0 0 64 64" focusable="false"><use href="#s-mono"/></svg>
+      </div>
+      <p class="s-eyebrow s-rise" style="--d:1">
+        <svg class="s-eyebrow__star" aria-hidden="true"><use href="#s-star"/></svg>
+        Studio indépendant d’applications
+      </p>
+      <h1 class="s-hero__title s-rise" id="hero-titre" style="--d:2">
+        <span>Petites apps.</span>
+        <span class="s-hero__title-2">Vrais changements.</span>
+      </h1>
+      <p class="s-hero__lead s-rise" style="--d:3">Nous créons des applications pensées pour améliorer le quotidien&#8239;: simples, utiles et faites avec soin.</p>
+      <div class="s-hero__actions s-rise" style="--d:4">
+        <a class="s-btn s-btn--primary" href="#apps">
+          Découvrir nos apps
+          <svg class="s-btn__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3.5 8.5 8 13l4.5-4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a class="s-btn s-btn--quiet" href="#studio">À propos du studio</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- C. Produits : Ignite en vedette -->
+  <section class="s-section s-apps" id="apps" aria-labelledby="apps-titre">
+    <div class="s-wrap">
+      <header class="s-section__head s-reveal">
+        <p class="s-label">Nos applications</p>
+        <h2 class="s-h2" id="apps-titre">Pensées pour le quotidien.</h2>
+      </header>
+
+      <article class="s-ignite s-reveal" aria-labelledby="ignite-titre">
+        <div class="s-ignite__text">
+          <div class="s-ignite__id">
+            <img class="s-ignite__icon" src="images/icon.png" alt="Icône d’Ignite" width="64" height="64">
+            <div>
+              <h3 class="s-ignite__name" id="ignite-titre">Ignite</h3>
+              <p class="s-ignite__kind">Bien-être numérique · iPhone</p>
+            </div>
+          </div>
+
+          <p class="s-ignite__headline">Moins de scroll.<br>Plus de vie.</p>
+          <p class="s-ignite__desc">Ignite t’aide à reprendre la main sur ton temps d’écran, avec une petite flamme qui grandit à chaque moment rendu à ta vie.</p>
+
+          <ul class="s-features">
+            <li><img src="images/studio/objectif.webp" alt="" width="40" height="40" loading="lazy">Des règles qui bloquent les apps trop prenantes</li>
+            <li><img src="images/studio/sablier.webp" alt="" width="40" height="40" loading="lazy">Des sessions «&#8239;Temps pour moi&#8239;»</li>
+            <li><img src="images/studio/quetes.webp" alt="" width="40" height="40" loading="lazy">Des quêtes du jour</li>
+            <li><img src="images/studio/streak.webp" alt="" width="40" height="40" loading="lazy">Une série et des récompenses</li>
+          </ul>
+
+          <div class="s-ignite__actions">
+            <a class="s-btn s-btn--ignite" href="ignite/">
+              Découvrir Ignite
+              <svg class="s-btn__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M8.5 3.5 13 8l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <span class="s-status">Bientôt sur l’App Store</span>
+          </div>
+        </div>
+
+        <figure class="s-ignite__visual">
+          <div class="s-phone">
+            <img class="s-phone__screen" src="images/studio/ignite-accueil.webp" alt="L’écran d’accueil d’Ignite : la petite flamme, son énergie du jour, le temps d’écran, les déverrouillages et la quête du jour." width="850" height="1850" loading="lazy" decoding="async">
+            <span class="s-phone__island" aria-hidden="true"></span>
+          </div>
+        </figure>
+      </article>
+
+      <p class="s-more s-reveal">
+        <svg class="s-more__star" aria-hidden="true"><use href="#s-star"/></svg>
+        D’autres idées sont en préparation.
+      </p>
+    </div>
+  </section>
+
+  <!-- D. Studio -->
+  <section class="s-section s-studio" id="studio" aria-labelledby="studio-titre">
+    <div class="s-wrap s-studio__grid">
+      <div class="s-studio__intro s-reveal">
+        <p class="s-label">Le studio</p>
+        <h2 class="s-h2" id="studio-titre">Construit avec intention.</h2>
+        <p class="s-studio__lead">Nous pensons que la technologie doit être simple, utile et humaine. Chaque application part d’un vrai problème du quotidien, et cherche à le résoudre sans bruit.</p>
+      </div>
+      <ol class="s-principles">
+        <li class="s-reveal"><span class="s-principles__num" aria-hidden="true">01</span><div><h3>Simplicité</h3><p>Une app, un problème, une réponse claire. Rien de superflu.</p></div></li>
+        <li class="s-reveal"><span class="s-principles__num" aria-hidden="true">02</span><div><h3>Soin du détail</h3><p>Chaque écran, chaque mot et chaque animation comptent.</p></div></li>
+        <li class="s-reveal"><span class="s-principles__num" aria-hidden="true">03</span><div><h3>Utilité au quotidien</h3><p>Ce qui compte, c’est ce que l’app change vraiment dans une journée.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
 </main>
-<footer>
-  <span>© 2026 Astreas Studio</span>
-  <a href="ignite/aide/">Aide et contact</a>
-  <a href="ignite/confidentialite/">Confidentialité Ignite</a>
-  <a href="ignite/conditions/">Conditions Ignite</a>
+
+<!-- E. Footer -->
+<footer class="s-footer" id="contact">
+  <div class="s-wrap">
+    <div class="s-footer__top">
+      <div class="s-footer__brand">
+        <a class="s-logo" href="./" aria-label="Astreas Studio, accueil">
+          <svg class="s-logo__mark" aria-hidden="true"><use href="#s-mono"/></svg>
+          <span class="s-logo__word">astreas studio<span class="s-logo__dot">.</span></span>
+        </a>
+        <p>Petites apps, vrais changements.</p>
+      </div>
+      <div class="s-footer__col">
+        <h2>Contact</h2>
+        <a href="mailto:contact@astreas-studio.com">contact@astreas-studio.com</a>
+      </div>
+      <div class="s-footer__col">
+        <h2>Ignite</h2>
+        <a href="ignite/">Découvrir Ignite</a>
+        <a href="ignite/aide/">Aide et contact</a>
+        <a href="ignite/confidentialite/">Confidentialité</a>
+        <a href="ignite/conditions/">Conditions et mentions légales</a>
+      </div>
+    </div>
+    <div class="s-footer__bottom">
+      <span>© <span data-year>2026</span> Astreas Studio</span>
+      <a href="#haut">Haut de page <span aria-hidden="true">↑</span></a>
+    </div>
+  </div>
 </footer>
 </body>
 </html>

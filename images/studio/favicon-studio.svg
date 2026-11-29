@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Icône d'onglet d'Astreas Studio : monogramme A + orbite fine + étoile. -->
+  <defs>
+    <linearGradient id="a" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7A69E0"/>
+      <stop offset="1" stop-color="#5443BE"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="#F3F0FF"/>
+  <g transform="translate(32 33) scale(.84) translate(-32 -32)">
+    <g transform="rotate(-20 32 38)" fill="none" stroke="#9C84E4" stroke-width="3.6" stroke-linecap="round"><path d="M5 38A27 8 0 0 1 59 38"/></g>
+    <path d="M32 6.5 51.8 56H41.4L32 31.2 22.6 56H12.2Z" fill="url(#a)"/>
+    <g transform="rotate(-20 32 38)" fill="none" stroke="#9C84E4" stroke-width="3.6" stroke-linecap="round"><path d="M59 38A27 8 0 0 1 5 38"/></g>
+    <path transform="translate(56.5 28.5) scale(.72)" d="M0-10C1.4-2.2 2.2-1.4 10 0 2.2 1.4 1.4 2.2 0 10-1.4 2.2-2.2 1.4-10 0-2.2-1.4-1.4-2.2 0-10Z" fill="#C98BD6"/>
+  </g>
+</svg>
