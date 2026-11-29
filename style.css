@@ -1,0 +1,118 @@
+/* Police Nunito hébergée sur le site lui-même (aucun appel à Google). Licence : fonts/OFL.txt */
+@font-face { font-family: "Nunito"; font-weight: 400; font-display: swap; src: url("fonts/Nunito_400Regular.ttf") format("truetype"); }
+@font-face { font-family: "Nunito"; font-weight: 700; font-display: swap; src: url("fonts/Nunito_700Bold.ttf") format("truetype"); }
+@font-face { font-family: "Nunito"; font-weight: 800; font-display: swap; src: url("fonts/Nunito_800ExtraBold.ttf") format("truetype"); }
+
+:root {
+  --nuit: #1C1A31;
+  --nuit-fonce: #15132A;
+  --carte: #26233F;
+  --creme: #FFF5DE;
+  --texte2: #CFC4B4;
+  --discret: #958BA6;
+  --flamme: #FF8A00;
+  --lumiere: #FFC166;
+  --accent: #8B6CF6;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--nuit);
+  color: var(--creme);
+  font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+a { color: var(--lumiere); }
+
+.haut {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 20px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.marque {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--creme);
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 20px;
+}
+
+.marque img { width: 36px; height: 36px; border-radius: 9px; }
+
+nav { display: flex; gap: 16px; flex-wrap: wrap; font-size: 15px; }
+nav a { color: var(--texte2); text-decoration: none; }
+nav a:hover, nav a[aria-current="page"] { color: var(--creme); }
+
+main { max-width: 760px; margin: 0 auto; padding: 8px 16px 48px; }
+
+.accueil { text-align: center; padding: 40px 0 24px; }
+.accueil img.icone { width: 120px; height: 120px; border-radius: 28px; box-shadow: 0 12px 40px rgba(255, 138, 0, 0.35); }
+.accueil h1 { font-size: clamp(30px, 7vw, 44px); line-height: 1.15; margin: 24px 0 12px; }
+.accueil p.sous-titre { color: var(--texte2); font-size: 19px; max-width: 520px; margin: 0 auto; }
+
+.bientot {
+  display: inline-block;
+  margin-top: 28px;
+  padding: 12px 22px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--flamme), var(--lumiere));
+  color: var(--nuit-fonce);
+  font-weight: 800;
+}
+
+.cartes { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; margin-top: 40px; }
+.carte { background: var(--carte); border-radius: 18px; padding: 20px; }
+.carte h2 { font-size: 18px; margin: 0 0 6px; color: var(--lumiere); }
+.carte p { margin: 0; color: var(--texte2); font-size: 16px; }
+
+.page h1 { font-size: clamp(28px, 6vw, 38px); line-height: 1.2; margin: 24px 0 4px; }
+.page .date { color: var(--discret); margin: 0 0 28px; font-size: 15px; }
+.page h2 { font-size: 21px; margin: 32px 0 8px; color: var(--lumiere); }
+.page p, .page li { color: var(--texte2); }
+.page strong { color: var(--creme); }
+
+.encadre { background: var(--carte); border-radius: 18px; padding: 18px 20px; margin: 20px 0; }
+.encadre p { margin: 0; }
+
+.a-completer { background: rgba(255, 90, 95, 0.2); color: #FFB3B5; padding: 0 4px; border-radius: 4px; }
+
+footer {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 24px 16px 40px;
+  border-top: 1px solid var(--carte);
+  color: var(--discret);
+  font-size: 14px;
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+footer a { color: var(--discret); }
+
+/* Accueil du studio */
+.studio { text-align: center; padding: 48px 0 16px; }
+.studio h1 { font-size: clamp(34px, 8vw, 52px); line-height: 1.1; margin: 0 0 12px; }
+.studio p { color: var(--texte2); font-size: 19px; max-width: 520px; margin: 0 auto; }
+.apps h2.titre { font-size: 15px; letter-spacing: .08em; text-transform: uppercase; color: var(--discret); margin: 40px 0 14px; }
+.app { display: flex; gap: 18px; align-items: center; background: var(--carte); border-radius: 22px; padding: 20px; color: var(--creme); text-decoration: none; }
+.app:hover { outline: 2px solid var(--flamme); }
+.app img { width: 84px; height: 84px; border-radius: 20px; flex-shrink: 0; }
+.app h3 { margin: 0 0 4px; font-size: 22px; }
+.app p { margin: 0; color: var(--texte2); font-size: 16px; }
+.app .lien { display: inline-block; margin-top: 8px; color: var(--lumiere); font-weight: 700; }
+.fil { font-size: 14px; color: var(--discret); margin: 0; }
+.fil a { color: var(--discret); }
