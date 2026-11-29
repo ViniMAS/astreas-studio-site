@@ -46,6 +46,18 @@
     if (m.matches) setMenu(false, false);
   });
 
+  // Passage entre pages : le téléphone d'Ignite ne « glisse » que s'il est visible des deux côtés,
+  // sinon simple fondu (évite qu'il traverse l'écran depuis une zone hors champ).
+  function namePhone() {
+    var phone = document.querySelector('.s-phone');
+    if (!phone) return;
+    var r = phone.getBoundingClientRect();
+    var visible = r.bottom > 0 && r.top < window.innerHeight;
+    phone.style.viewTransitionName = visible ? 'ignite-phone' : 'none';
+  }
+  window.addEventListener('pageswap', namePhone);
+  window.addEventListener('pagereveal', namePhone);
+
   // Révélation des sections : une seule fois, puis on arrête d'observer
   var items = document.querySelectorAll('.s-reveal');
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;

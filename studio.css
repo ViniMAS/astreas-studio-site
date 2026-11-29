@@ -199,9 +199,8 @@ html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-t
   gap: clamp(32px, 5vw, 72px);
   padding: clamp(28px, 5vw, 64px);
   border-radius: var(--studio-radius-lg);
-  background:
-    radial-gradient(120% 90% at 100% 0%, rgba(255, 193, 102, .32), transparent 60%),
-    linear-gradient(160deg, #FFF8EA 0%, var(--ignite-cream) 55%, #FFE9CF 100%);
+  /* crème → pêche → soupçon de lavande : annonce le hero de /ignite/ */
+  background: linear-gradient(135deg, #FFF8EE 0%, #F8E3D5 58%, #E8DDF2 100%);
   box-shadow: var(--studio-shadow);
   overflow: hidden;
 }
@@ -226,8 +225,8 @@ html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-t
 .s-features img { width: 40px; height: 40px; flex: none; }
 
 .s-ignite__actions { margin-top: 36px; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 18px; }
-.s-btn--ignite { background: var(--ignite-night); color: var(--ignite-cream) !important; box-shadow: 0 10px 26px rgba(28, 26, 49, .22); }
-.s-btn--ignite:hover { background: #2A2746; transform: translateY(-1px); }
+.s-btn--ignite { background: #211D34; color: #FFF8EF !important; box-shadow: 0 10px 26px rgba(33, 29, 52, .22); }
+.s-btn--ignite:hover { background: #2E2948; transform: translateY(-1px); }
 .s-btn--ignite:hover .s-btn__arrow { transform: translateX(3px); }
 .s-status {
   display: inline-flex; align-items: center; gap: 8px;
@@ -326,8 +325,18 @@ html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-t
   .js .s-principles li.s-reveal:nth-child(2) { transition-delay: 70ms; }
   .js .s-principles li.s-reveal:nth-child(3) { transition-delay: 140ms; }
 }
+/* Passage accueil ⇄ /ignite/ : fondu court entre pages (navigateurs compatibles uniquement).
+   Le téléphone d'Ignite glisse d'une page à l'autre quand il est visible (nom posé par studio.js). */
+@view-transition { navigation: auto; }
+.s-header { view-transition-name: site-header; }
+.vt-in .s-rise { animation: none; } /* arrivée par fondu : pas de deuxième animation */
+::view-transition-group(*),
+::view-transition-old(*),
+::view-transition-new(*) { animation-duration: .3s; animation-timing-function: cubic-bezier(.22, 1, .36, 1); }
+
 @media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
+  html { scroll-behavior: auto !important; }
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
   .studio-home *, .studio-home *::before, .studio-home *::after { transition-duration: .01ms !important; animation: none !important; }
 }
 

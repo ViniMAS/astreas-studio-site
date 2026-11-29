@@ -15,7 +15,7 @@
 <link rel="icon" href="images/studio/favicon-studio-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="images/studio/apple-touch-icon-studio.png">
 <link rel="stylesheet" href="studio.css">
-<script>document.documentElement.classList.add('js')</script>
+<script>document.documentElement.classList.add('js');addEventListener('pagereveal',function(e){if(e.viewTransition)document.documentElement.classList.add('vt-in')})</script>
 <script src="studio.js" defer></script>
 </head>
 <body class="studio-home">
@@ -119,7 +119,7 @@
       <article class="s-ignite s-reveal" aria-labelledby="ignite-titre">
         <div class="s-ignite__text">
           <div class="s-ignite__id">
-            <img class="s-ignite__icon" src="images/icon.png" alt="Icône d’Ignite" width="64" height="64">
+            <img class="s-ignite__icon" src="images/studio/ignite-icone-256.png" alt="Icône d’Ignite" width="64" height="64">
             <div>
               <h3 class="s-ignite__name" id="ignite-titre">Ignite</h3>
               <p class="s-ignite__kind">Bien-être numérique · iPhone</p>
@@ -127,13 +127,13 @@
           </div>
 
           <p class="s-ignite__headline">Moins de scroll.<br>Plus de vie.</p>
-          <p class="s-ignite__desc">Ignite t’aide à reprendre la main sur ton temps d’écran, avec une petite flamme qui grandit à chaque moment rendu à ta vie.</p>
+          <p class="s-ignite__desc">Ignite bloque les apps qui te happent et, à la place, te propose des pauses et des quêtes choisies selon ce qui compte pour toi&#8239;: mieux dormir, voir tes proches, avancer un projet…</p>
 
           <ul class="s-features">
+            <li><img src="images/studio/quetes.webp" alt="" width="40" height="40" loading="lazy">3 quêtes par jour, selon tes objectifs</li>
+            <li><img src="images/studio/sablier.webp" alt="" width="40" height="40" loading="lazy">Une petite pause au lieu du scroll</li>
             <li><img src="images/studio/objectif.webp" alt="" width="40" height="40" loading="lazy">Des règles qui bloquent les apps trop prenantes</li>
-            <li><img src="images/studio/sablier.webp" alt="" width="40" height="40" loading="lazy">Des sessions «&#8239;Temps pour moi&#8239;»</li>
-            <li><img src="images/studio/quetes.webp" alt="" width="40" height="40" loading="lazy">Des quêtes du jour</li>
-            <li><img src="images/studio/streak.webp" alt="" width="40" height="40" loading="lazy">Une série et des récompenses</li>
+            <li><img src="images/studio/streak.webp" alt="" width="40" height="40" loading="lazy">Une flamme qui grandit avec toi</li>
           </ul>
 
           <div class="s-ignite__actions">

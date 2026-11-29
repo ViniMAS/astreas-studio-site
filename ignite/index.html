@@ -2,35 +2,213 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Ignite – Astreas Studio</title>
 <meta name="description" content="Ignite, l’app iPhone qui t’aide à reprendre la main sur ton temps d’écran.">
+<link rel="canonical" href="https://astreas-studio.com/ignite/">
+<meta name="theme-color" content="#FFF8EF">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ignite – Astreas Studio">
+<meta property="og:description" content="L’app iPhone qui t’aide à reprendre la main sur ton temps d’écran, avec une petite flamme qui grandit à chaque moment rendu à ta vie.">
+<meta property="og:url" content="https://astreas-studio.com/ignite/">
 <link rel="icon" href="../favicon.png">
-<link rel="stylesheet" href="../style.css">
+<link rel="apple-touch-icon" href="../images/studio/ignite-icone-256.png">
+<link rel="preload" href="../fonts/Nunito_800ExtraBold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="../studio.css">
+<link rel="stylesheet" href="ignite.css">
+<script>document.documentElement.classList.add('js');addEventListener('pagereveal',function(e){if(e.viewTransition)document.documentElement.classList.add('vt-in')})</script>
+<script src="../studio.js" defer></script>
+<script src="ignite.js" defer></script>
 </head>
-<body>
-<header class="haut">
-  <a class="marque" href="../">Astreas Studio</a>
-  <nav><a href="../ignite/" aria-current="page">Ignite</a> <a href="../ignite/aide/">Aide et contact</a> <a href="../ignite/confidentialite/">Confidentialité</a> <a href="../ignite/conditions/">Conditions</a></nav>
+<body class="studio-home ignite-page">
+<a class="s-skip" href="#contenu">Aller au contenu</a>
+
+<!-- Monogramme Astreas (identique à l'accueil du studio) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="s-a-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7A69E0"/>
+      <stop offset="1" stop-color="#5443BE"/>
+    </linearGradient>
+  </defs>
+  <symbol id="s-mono" viewBox="0 0 64 64">
+    <g transform="rotate(-20 32 38)" fill="none" stroke="#9C84E4" stroke-width="2.6" stroke-linecap="round"><path d="M5 38A27 8 0 0 1 59 38"/></g>
+    <path d="M32 6.5 51.8 56H41.4L32 31.2 22.6 56H12.2Z" fill="url(#s-a-grad)"/>
+    <g transform="rotate(-20 32 38)" fill="none" stroke="#9C84E4" stroke-width="2.6" stroke-linecap="round"><path d="M59 38A27 8 0 0 1 5 38"/></g>
+    <path transform="translate(56.5 28.5) scale(.72)" d="M0-10C1.4-2.2 2.2-1.4 10 0 2.2 1.4 1.4 2.2 0 10-1.4 2.2-2.2 1.4-10 0-2.2-1.4-1.4-2.2 0-10Z" fill="#C98BD6"/>
+  </symbol>
+</svg>
+
+<header class="s-header" id="haut">
+  <div class="s-header__inner">
+    <a class="s-logo" href="../" aria-label="Astreas Studio, accueil">
+      <svg class="s-logo__mark" aria-hidden="true"><use href="#s-mono"/></svg>
+      <span class="s-logo__word">astreas studio<span class="s-logo__dot">.</span></span>
+    </a>
+    <button class="s-menu-btn" type="button" aria-expanded="false" aria-controls="s-nav">
+      <span class="s-menu-btn__bars" aria-hidden="true"></span>
+      <span class="s-visually-hidden">Menu</span>
+    </button>
+    <nav class="s-nav" id="s-nav" aria-label="Navigation principale">
+      <a href="../#apps" class="is-current">Applications</a>
+      <a href="../#studio">À propos</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
 </header>
-<main>
-<section class="accueil">
-  <img class="icone" src="../images/icon.png" alt="Icône d’Ignite">
-  <h1>Ta vie est trop précieuse pour la laisser défiler.</h1>
-  <p class="sous-titre">Ignite t’aide à reprendre la main sur ton temps d’écran, avec une petite flamme qui grandit à chaque moment rendu à ta vie.</p>
-  <span class="bientot">Bientôt sur l’App Store</span>
-</section>
-<section class="cartes">
-  <div class="carte"><h2>Des règles qui protègent</h2><p>Choisis les applications qui te prennent trop de temps, les jours et les horaires : l’iPhone les bloque pour toi.</p></div>
-  <div class="carte"><h2>Du temps pour toi</h2><p>Lance une session « Temps pour moi » et pose ton téléphone pour de vrai.</p></div>
-  <div class="carte"><h2>Une flamme à faire grandir</h2><p>Quêtes du jour, série et récompenses : chaque bon moment nourrit ta flamme.</p></div>
-</section>
+
+<main id="contenu">
+
+  <!-- Hero lumineux -->
+  <section class="i-hero" aria-labelledby="i-titre">
+    <div class="s-wrap i-hero__grid">
+      <div class="i-hero__text">
+        <a class="i-back s-rise" style="--d:0" href="../#apps">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8H3M7.5 3.5 3 8l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Nos applications
+        </a>
+        <div class="i-id s-rise" style="--d:1">
+          <img src="../images/studio/ignite-icone-256.png" alt="" width="64" height="64">
+          <div>
+            <p class="i-id__name">Ignite</p>
+            <p class="i-id__by">Par Astreas Studio</p>
+          </div>
+        </div>
+        <h1 class="i-title s-rise" id="i-titre" style="--d:2">Ta vie est trop précieuse pour la laisser défiler.</h1>
+        <p class="i-lead s-rise" style="--d:3">Ignite t’aide à reprendre la main sur ton temps d’écran, avec une petite flamme qui grandit à chaque moment rendu à ta vie.</p>
+        <p class="s-rise" style="--d:4"><span class="i-status">Bientôt sur l’App Store</span></p>
+      </div>
+
+      <figure class="i-hero__visual s-rise" style="--d:2">
+        <div class="s-phone">
+          <img class="s-phone__screen" src="../images/studio/ignite-accueil.webp" alt="L’écran d’accueil d’Ignite : la petite flamme, son énergie du jour, le temps d’écran, les déverrouillages et la quête du jour." width="850" height="1850" fetchpriority="high" decoding="sync">
+          <span class="s-phone__island" aria-hidden="true"></span>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Passage vers l'univers d'Ignite : crème → pêche → crépuscule → nuit -->
+  <section class="i-bridge" aria-labelledby="i-bridge-titre">
+    <div class="s-wrap s-reveal">
+      <p class="i-eyebrow">Une autre façon de se déconnecter</p>
+      <h2 class="i-h2" id="i-bridge-titre">Et si chaque minute comptait&#8239;?</h2>
+    </div>
+  </section>
+  <div class="i-fade" aria-hidden="true"></div>
+
+  <!-- Univers sombre d'Ignite -->
+  <section class="i-world" aria-labelledby="i-world-titre">
+    <div class="s-wrap">
+      <div class="i-world__grid">
+        <div class="i-world__text s-reveal">
+          <p class="i-eyebrow i-eyebrow--orange">L’expérience Ignite</p>
+          <h2 class="i-h2" id="i-world-titre">Retrouve ton temps.<br>Fais grandir ta flamme.</h2>
+        </div>
+        <div class="i-scene s-reveal" aria-hidden="true">
+          <img class="i-scene__decor" src="../images/ignite/decor-rayonnante.webp" alt="" width="1100" height="1204" loading="lazy" decoding="async">
+          <span class="i-scene__glow"></span>
+          <img class="i-scene__flame" src="../images/ignite/flamme-rayonnante.webp" alt="" width="640" height="640" loading="lazy" decoding="async">
+        </div>
+      </div>
+
+      <!-- Le cœur d'Ignite : pauses et quêtes choisies selon ce qui compte pour toi.
+           Les textes viennent tels quels de l'app. Ne pas afficher de nombre de quêtes ou de pauses : le catalogue évoluera. -->
+      <section class="i-match" aria-labelledby="i-match-titre">
+        <div class="i-match__head s-reveal">
+          <p class="i-eyebrow i-eyebrow--orange">Pensé pour toi</p>
+          <h2 class="i-h2" id="i-match-titre">Des pauses et des quêtes qui te ressemblent.</h2>
+          <p class="i-match__lead">Au départ, tu dis à Ignite ce qui compte pour toi. Ensuite, chaque envie de scroller devient une petite pause, et chaque jour t’apporte trois quêtes pour avancer vers ce qui t’importe.</p>
+          <p class="i-match__facts">Adapté à ton profil et à tes objectifs</p>
+        </div>
+
+        <div class="i-match__box s-reveal">
+          <p class="i-goals__label" id="i-goals-label">Choisis un objectif&#8239;:</p>
+          <div class="i-goals" role="group" aria-labelledby="i-goals-label">
+            <button type="button" class="i-goal" data-goal="social" aria-pressed="true">Passer plus de temps avec mes proches</button>
+            <button type="button" class="i-goal" data-goal="sleep" aria-pressed="false">Mieux dormir et me reposer</button>
+            <button type="button" class="i-goal" data-goal="focus" aria-pressed="false">Mieux me concentrer</button>
+            <button type="button" class="i-goal" data-goal="stress" aria-pressed="false">Réduire mon stress</button>
+            <button type="button" class="i-goal" data-goal="project" aria-pressed="false">Lancer un projet personnel</button>
+            <button type="button" class="i-goal" data-goal="career" aria-pressed="false">Progresser dans mes études ou ma carrière</button>
+            <button type="button" class="i-goal" data-goal="fit" aria-pressed="false">Me remettre en forme</button>
+            <button type="button" class="i-goal" data-goal="motivation" aria-pressed="false">Retrouver ma motivation</button>
+          </div>
+
+          <div class="i-match__result" aria-live="polite">
+            <article class="i-pause">
+              <p class="i-pause__when">Quand tu ouvres une app bloquée</p>
+              <p class="i-pause__kicker">Avant d’ouvrir, une petite pause&#8239;?</p>
+              <p class="i-pause__micro" data-field="micro">Pense à une personne que tu apprécies.</p>
+              <p class="i-pause__or" aria-hidden="true">ou</p>
+              <p class="i-pause__alt" data-field="alt"><span class="s-visually-hidden">ou </span>Envoie un message personnel à un proche.</p>
+            </article>
+            <article class="i-quests">
+              <p class="i-pause__when">Tes quêtes du jour <span class="i-quests__uni" data-field="universe">· Lien social</span></p>
+              <ol class="i-quests__list" data-field="quests">
+                <li><span class="i-q__title">Prendre des nouvelles</span><span class="i-q__text">Appelle ou échange avec une personne qui compte.</span><span class="i-q__min">10 min</span></li>
+                <li><span class="i-q__title">Proposer un moment ensemble</span><span class="i-q__text">Invite quelqu’un à un café, un appel ou une balade.</span><span class="i-q__min">5 min</span></li>
+                <li><span class="i-q__title">Dire merci à quelqu’un</span><span class="i-q__text">Exprime ta gratitude à une personne.</span><span class="i-q__min">2 min</span></li>
+              </ol>
+            </article>
+          </div>
+          <p class="i-match__note">Exemple tiré de l’app. Chaque jour, Ignite renouvelle ses propositions selon tes objectifs.</p>
+        </div>
+      </section>
+
+      <ul class="i-cards">
+        <li class="i-card s-reveal">
+          <img src="../images/studio/objectif.webp" alt="" width="44" height="44" loading="lazy">
+          <h3>Des règles qui protègent</h3>
+          <p>Choisis les applications qui te prennent trop de temps, les jours et les horaires&#8239;: l’iPhone les bloque pour toi.</p>
+        </li>
+        <li class="i-card s-reveal">
+          <img src="../images/studio/sablier.webp" alt="" width="44" height="44" loading="lazy">
+          <h3>Du temps pour toi</h3>
+          <p>Lance une session «&#8239;Temps pour moi&#8239;» et pose ton téléphone pour de vrai.</p>
+        </li>
+        <li class="i-card s-reveal">
+          <img src="../images/studio/streak.webp" alt="" width="44" height="44" loading="lazy">
+          <h3>Une flamme à faire grandir</h3>
+          <p>Quêtes du jour, série et récompenses&#8239;: chaque bon moment nourrit ta flamme.</p>
+        </li>
+      </ul>
+
+      <div class="i-end s-reveal">
+        <span class="i-status">Bientôt sur l’App Store</span>
+        <a class="i-help" href="aide/">Une question&#8239;? Aide et contact <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
 </main>
-<footer>
-  <span>© 2026 Astreas Studio</span>
-  <a href="../ignite/aide/">Aide et contact</a>
-  <a href="../ignite/confidentialite/">Confidentialité Ignite</a>
-  <a href="../ignite/conditions/">Conditions Ignite</a>
+
+<footer class="s-footer s-footer--night" id="contact">
+  <div class="s-wrap">
+    <div class="s-footer__top">
+      <div class="s-footer__brand">
+        <a class="s-logo" href="../" aria-label="Astreas Studio, accueil">
+          <svg class="s-logo__mark" aria-hidden="true"><use href="#s-mono"/></svg>
+          <span class="s-logo__word">astreas studio<span class="s-logo__dot">.</span></span>
+        </a>
+        <p>Petites apps, vrais changements.</p>
+      </div>
+      <div class="s-footer__col">
+        <h2>Contact</h2>
+        <a href="mailto:contact@astreas-studio.com">contact@astreas-studio.com</a>
+      </div>
+      <div class="s-footer__col">
+        <h2>Ignite</h2>
+        <a href="aide/">Aide et contact</a>
+        <a href="confidentialite/">Confidentialité</a>
+        <a href="conditions/">Conditions et mentions légales</a>
+      </div>
+    </div>
+    <div class="s-footer__bottom">
+      <span>© <span data-year>2026</span> Astreas Studio</span>
+      <a href="#haut">Haut de page <span aria-hidden="true">↑</span></a>
+    </div>
+  </div>
 </footer>
 </body>
 </html>
