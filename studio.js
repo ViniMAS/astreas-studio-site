@@ -72,6 +72,6 @@
         io.unobserve(entry.target);
       }
     });
-  }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+  }, { rootMargin: '0px 0px 12% 0px', threshold: 0 }); // révèle juste avant l'arrivée à l'écran : pas d'écran vide en défilant vite
   items.forEach(function (el) { io.observe(el); });
 })();

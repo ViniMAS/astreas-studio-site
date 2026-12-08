@@ -4,13 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Astreas Studio — Petites apps, vrais changements</title>
-<meta name="description" content="Astreas Studio est un studio indépendant qui crée des applications pensées pour améliorer le quotidien, dont Ignite.">
+<meta name="description" content="Astreas Studio crée des applications pensées pour améliorer le quotidien, dont Ignite, l’app iPhone qui bloque les apps distrayantes et t’oriente vers tes objectifs.">
 <link rel="canonical" href="https://astreas-studio.com/">
 <meta name="theme-color" content="#FAFAFC">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Astreas Studio — Petites apps, vrais changements">
 <meta property="og:description" content="Un studio indépendant qui crée des applications pensées pour améliorer le quotidien.">
 <meta property="og:url" content="https://astreas-studio.com/">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Astreas Studio">
+<meta property="og:image" content="https://astreas-studio.com/images/studio/partage-studio.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Le logo d’Astreas Studio et la phrase « Petites apps. Vrais changements. »">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="images/studio/favicon-studio.svg" type="image/svg+xml">
 <link rel="icon" href="images/studio/favicon-studio-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="images/studio/apple-touch-icon-studio.png">
@@ -122,18 +129,18 @@
             <img class="s-ignite__icon" src="images/studio/ignite-icone-256.png" alt="Icône d’Ignite" width="64" height="64">
             <div>
               <h3 class="s-ignite__name" id="ignite-titre">Ignite</h3>
-              <p class="s-ignite__kind">Bien-être numérique · iOS · <span class="s-nowrap">bientôt sur Android</span></p>
+              <p class="s-ignite__kind">Temps pour soi · iPhone · <span class="s-nowrap">bientôt sur Android</span></p>
             </div>
           </div>
 
-          <p class="s-ignite__headline">Moins de scroll.<br>Plus de vie.</p>
-          <p class="s-ignite__desc">Ignite bloque les apps qui te happent et, à la place, te propose des pauses et des quêtes choisies selon ce qui compte pour toi&#8239;: mieux dormir, voir tes proches, avancer un projet…</p>
+          <p class="s-ignite__headline">Moins d’écran.<br>Plus de vie.</p>
+          <p class="s-ignite__desc">Quand tu as envie d’utiliser ton smartphone, Ignite te demande de quoi tu as besoin, puis te propose une petite pause ou un petit pas vers ton objectif&#8239;: mieux dormir, voir tes proches, avancer un projet…</p>
 
           <ul class="s-features">
-            <li><img src="images/studio/quetes.webp" alt="" width="40" height="40" loading="lazy">3 quêtes par jour, selon tes objectifs</li>
-            <li><img src="images/studio/sablier.webp" alt="" width="40" height="40" loading="lazy">Une petite pause au lieu du scroll</li>
-            <li><img src="images/studio/objectif.webp" alt="" width="40" height="40" loading="lazy">Des règles qui bloquent les apps trop prenantes</li>
-            <li><img src="images/studio/streak.webp" alt="" width="40" height="40" loading="lazy">Une flamme qui grandit avec toi</li>
+            <li><img src="images/studio/sablier.webp" alt="" width="40" height="40" loading="lazy">Une pause selon ton besoin du moment</li>
+            <li><img src="images/studio/quetes.webp" alt="" width="40" height="40" loading="lazy">Des quêtes chaque jour, loin de l’écran</li>
+            <li><img src="images/studio/objectif.webp" alt="" width="40" height="40" loading="lazy">Une règle en une phrase pour protéger ton temps</li>
+            <li><img src="images/studio/streak.webp" alt="" width="40" height="40" loading="lazy">Un bilan chaque semaine, à partager</li>
           </ul>
 
           <div class="s-ignite__actions">
@@ -147,16 +154,19 @@
 
         <figure class="s-ignite__visual">
           <div class="s-phone">
-            <img class="s-phone__screen" src="images/studio/ignite-accueil.jpg" alt="L’écran d’accueil d’Ignite : la petite flamme, son énergie du jour, le temps d’écran, les déverrouillages et la quête du jour." width="720" height="1567" loading="lazy" decoding="async">
+            <img class="s-phone__screen" src="images/ignite/accueil-etoile.webp" alt="L’écran d’accueil d’Ignite : la flamme au sommet de sa forme, le temps d’écran du jour, les déverrouillages, le temps pour soi et la quête du jour." width="720" height="1564" loading="lazy" decoding="async">
             <span class="s-phone__island" aria-hidden="true"></span>
           </div>
         </figure>
       </article>
 
-      <p class="s-more s-reveal">
-        <svg class="s-more__star" aria-hidden="true"><use href="#s-star"/></svg>
-        D’autres idées sont en préparation.
-      </p>
+      <div class="s-next s-reveal">
+        <svg class="s-next__star" aria-hidden="true"><use href="#s-star"/></svg>
+        <div>
+          <p class="s-next__label">Prochaine application</p>
+          <p class="s-next__text">Une nouvelle idée pour le quotidien est en préparation. Elle rejoindra Ignite ici.</p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -176,10 +186,34 @@
     </div>
   </section>
 
+  <!-- Contact : aide Ignite d'un côté, studio de l'autre -->
+  <section class="s-section s-contact" id="contact" aria-labelledby="contact-titre">
+    <div class="s-wrap">
+      <header class="s-section__head s-reveal">
+        <p class="s-label">Contact</p>
+        <h2 class="s-h2" id="contact-titre">Une question&#8239;?</h2>
+      </header>
+      <div class="s-contact__grid">
+        <a class="s-contact__card s-reveal" href="ignite/aide/">
+          <img src="images/studio/ignite-icone-256.png" alt="" width="48" height="48" loading="lazy">
+          <h3>Aide pour Ignite</h3>
+          <p>Abonnement, blocage des apps, réglages&#8239;: les réponses aux questions fréquentes, et comment nous joindre.</p>
+          <span class="s-contact__go">Ouvrir l’aide <span aria-hidden="true">→</span></span>
+        </a>
+        <a class="s-contact__card s-reveal" href="mailto:contact@astreas-studio.com">
+          <svg class="s-contact__mark" viewBox="0 0 64 64" aria-hidden="true"><use href="#s-mono"/></svg>
+          <h3>Écrire au studio</h3>
+          <p>Une idée, un partenariat, une demande de la presse&#8239;: nous lisons tous les messages.</p>
+          <span class="s-contact__go">contact@astreas-studio.com</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
 </main>
 
 <!-- E. Footer -->
-<footer class="s-footer" id="contact">
+<footer class="s-footer">
   <div class="s-wrap">
     <div class="s-footer__top">
       <div class="s-footer__brand">
